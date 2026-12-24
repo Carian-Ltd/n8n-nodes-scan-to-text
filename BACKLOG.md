@@ -9,10 +9,10 @@ The Actor behind it is in `../scan-to-text`. If its input, output or price chang
 
 | # | Job | State |
 |---|---|---|
-| N1 | npm account for Carian (sign-in with two factors) | waiting for owner: opens it (said yes on 2026-12-24) |
+| N1 | npm account for Carian (user `carian-ltd`) | done 2026-12-24 |
 | N2 | Make this GitHub repository public; n8n requires it for verification | done 2026-12-24 |
-| N3 | First publish, after N1 and N2. npm lets you set a trusted publisher only for a package that exists. So the first time: a short-lived npm token as the GitHub secret `NPM_TOKEN`, then push the tag `0.1.0`. After that: set the trusted publisher (`publish.yml`), delete the secret and the token | open |
-| N4 | After N3: run `npx @n8n/scan-community-package n8n-nodes-scan-to-text`, then submit in the n8n Creator Portal. Tick "official representative" only if it fits: the service behind the node is our Actor, but it runs on Apify | open |
+| N3 | First publish: 0.1.0 is on npm with provenance since 2026-12-24 (tag `0.1.0`, GitHub Actions). Left: set the trusted publisher on npmjs.com (Carian-Ltd / n8n-nodes-scan-to-text / `publish.yml`), then delete the GitHub secret `NPM_TOKEN` and the npm token | waiting for owner: sets the trusted publisher |
+| N4 | `npx @n8n/scan-community-package` passed on 2026-12-24. Left: submit in the n8n Creator Portal (review up to 4 weeks). Tick "official representative" only if it fits: the service behind the node is our Actor, but it runs on Apify | waiting for owner: submits |
 | N5 | After N3: link the node on the Actor's page and on carianltd.com | open |
 
 ## Done
