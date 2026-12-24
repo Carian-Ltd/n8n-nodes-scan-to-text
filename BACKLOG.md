@@ -11,7 +11,7 @@ The Actor behind it is in `../scan-to-text`. If its input, output or price chang
 |---|---|---|
 | N1 | npm account for Carian (user `carian-ltd`) | done 2026-12-24 |
 | N2 | Make this GitHub repository public; n8n requires it for verification | done 2026-12-24 |
-| N3 | 0.1.0 is on npm since 2026-12-24. Trusted publisher is set and the GitHub secret `NPM_TOKEN` is deleted, but publishing 0.1.1 fails with "OIDC permission denied for this action": the allowed action `npm publish` is probably not ticked. Then: rerun the publish run of tag `0.1.1` (before 2026-12-26 11:05 UTC, or the setting must be made again); the owner deletes the npm token | waiting for owner: tick `npm publish` under Allowed actions on npmjs.com |
+| N3 | First publish 0.1.0, trusted publisher, 0.1.1 published by GitHub without a stored token; a new version now only needs a pushed version tag. The owner may delete the npm token | done 2026-12-24 |
 | N4 | n8n review: package check passed, owner submitted it on 2026-12-24 (advice: "official representative" left empty). Answer by e-mail, up to 4 weeks (about 2027-01-21) | waiting for n8n |
 | N5 | Link the node on the Actor's page and on carianltd.com | carianltd.com done 2026-12-24; the line is in the Actor's README, on Apify with its next upload |
 
