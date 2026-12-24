@@ -1,0 +1,52 @@
+{
+	"name": "Read an uploaded scan",
+	"nodes": [
+		{
+			"parameters": {
+				"formTitle": "Read a document",
+				"formDescription": "Upload a PDF, a scan or a photo.",
+				"formFields": {
+					"values": [
+						{
+							"fieldLabel": "document",
+							"fieldType": "file",
+							"multipleFiles": false,
+							"requiredField": true
+						}
+					]
+				},
+				"options": {}
+			},
+			"id": "5d0f3a5e-6b0c-4f57-9a43-0c5b1d1f0a01",
+			"name": "Upload Form",
+			"type": "n8n-nodes-base.formTrigger",
+			"typeVersion": 2.2,
+			"position": [0, 0],
+			"webhookId": "3c1c9a52-52f4-4a0e-8a59-6f6b8f3f7a11"
+		},
+		{
+			"parameters": {
+				"operation": "readBinary",
+				"binaryPropertyName": "document",
+				"simplify": true,
+				"options": {
+					"attachFiles": ["excel"],
+					"maxTotalChargeUsd": 0.05
+				}
+			},
+			"id": "5d0f3a5e-6b0c-4f57-9a43-0c5b1d1f0a02",
+			"name": "Scan to Text",
+			"type": "n8n-nodes-scan-to-text.scanToText",
+			"typeVersion": 1,
+			"position": [240, 0]
+		}
+	],
+	"connections": {
+		"Upload Form": {
+			"main": [[{ "node": "Scan to Text", "type": "main", "index": 0 }]]
+		}
+	},
+	"settings": {
+		"executionOrder": "v1"
+	}
+}
