@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-scan-to-text",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n community node that reads scans, photos and PDFs into text and tables with the Apify Actor Scan to Text and Excel",
 	"license": "MIT",
 	"homepage": "https://github.com/Carian-Ltd/n8n-nodes-scan-to-text",
