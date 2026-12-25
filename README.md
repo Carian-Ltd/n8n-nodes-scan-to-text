@@ -100,7 +100,7 @@ If n8n itself is stopped in the middle, the upload can stay in your account. The
 **Reading**
 
 - Pages with real text are read inside the run in your own Apify account.
-- Pictures of scanned pages are sent, encrypted, to a server of Carian Ltd in France. It gets only the picture of the page, not the file, its name or who you are. It keeps the picture and the text in memory while it reads and saves neither.
+- Pictures of scanned pages are sent, encrypted, to a server of Carian Ltd in Germany. It gets only the picture of the page, not the file, its name or who you are. It keeps the picture and the text in memory while it reads and saves neither.
 - No other company and no outside AI service gets your files.
 
 **Results**: the text, the tables and the result files stay in your Apify account until the storage time of your plan ends, or until you delete the run and its storage. Anyone who has a complete `textFile` or `excelFile` link can open that file, so treat these links like the file.
