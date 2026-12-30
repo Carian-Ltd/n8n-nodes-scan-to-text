@@ -50,7 +50,7 @@ export class ScanToText implements INodeType {
 		group: ['transform'],
 		version: 1,
 		subtitle:
-			'={{$parameter["operation"] === "readAddress" ? "read file from address" : "read binary file"}}',
+			'={{$parameter["operation"] === "readAddress" ? "read from URL" : "read from file"}}',
 		description: 'Read scans, photos and PDFs into text and tables',
 		defaults: {
 			name: 'Scan to Text',
@@ -66,22 +66,36 @@ export class ScanToText implements INodeType {
 		],
 		properties: [
 			{
-				displayName: 'Operation',
-				name: 'operation',
+				displayName: 'Resource',
+				name: 'resource',
 				type: 'options',
 				noDataExpression: true,
 				options: [
 					{
-						name: 'Read Binary File',
+						name: 'Document',
+						value: 'document',
+					},
+				],
+				default: 'document',
+			},
+			{
+				displayName: 'Operation',
+				name: 'operation',
+				type: 'options',
+				noDataExpression: true,
+				displayOptions: { show: { resource: ['document'] } },
+				options: [
+					{
+						name: 'Read From File',
 						value: 'readBinary',
-						description: 'Read a file that an earlier node has put into the item',
-						action: 'Read binary file',
+						description: 'Read a document from a binary file that an earlier node put on the item',
+						action: 'Read a document from a file',
 					},
 					{
-						name: 'Read File From Address',
+						name: 'Read From URL',
 						value: 'readAddress',
-						description: 'Read a file from a public web address',
-						action: 'Read file from address',
+						description: 'Read a document from a public web address',
+						action: 'Read a document from a URL',
 					},
 				],
 				default: 'readBinary',
@@ -140,12 +154,12 @@ export class ScanToText implements INodeType {
 							{
 								name: 'Excel File',
 								value: 'excel',
-								description: 'One sheet for each table, in the binary field "excel"',
+								description: "One sheet for each table, in the binary field 'excel'",
 							},
 							{
 								name: 'Text File',
 								value: 'text',
-								description: 'The complete text, in the binary field "text"',
+								description: "The complete text, in the binary field 'text'",
 							},
 						],
 						default: [],

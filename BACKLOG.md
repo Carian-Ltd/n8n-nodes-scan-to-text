@@ -12,7 +12,7 @@ The Actor behind it is in `../scan-to-text`. If its input, output or price chang
 | N1 | npm account for Carian (user `carian-ltd`) | done 2026-12-24 |
 | N2 | Make this GitHub repository public; n8n requires it for verification | done 2026-12-24 |
 | N3 | First publish 0.1.0, trusted publisher, 0.1.1 published by GitHub without a stored token; a new version now only needs a pushed version tag. The owner may delete the npm token | done 2026-12-24 |
-| N4 | n8n review: the pre-checks passed 2026-12-24, n8n now asks for a demo video (no public rules for it found) | waiting for n8n: the owner uploaded the demo video on 2026-12-24; answer by e-mail |
+| N4 | n8n review: pre-checks passed 2026-12-24, demo video uploaded 2026-12-24, REJECTED (owner told me 2026-12-28, generic reason). Self-review 2026-12-30 against n8n's current verified-node guidelines: official `@n8n/scan-community-package` scan of 0.1.1 PASSED (provenance + security), so the cause is a human-review judgment (most likely "utility / thin wrapper" or "duplicate of the existing Apify node"). Prepared 0.2.0: added a **Document** resource/operation model, dropped the self-applied "Utility" codex category, single-quoted field refs. Lint/build/tests pass. | waiting for owner: npm-publish 0.2.0 (push a v0.2.0 tag) and resubmit at creators.n8n.io; in the resubmission note, argue it is a distinct OCR *service* (Carian's Scan to Text), not a generic Apify-actor wrapper. 0.1.1 stays published. |
 | N5 | Link the node on the Actor's page and on carianltd.com | carianltd.com done 2026-12-24; the line is in the Actor's README, on Apify with its next upload |
 
 ## Done

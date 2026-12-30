@@ -25,10 +25,12 @@ A credential made for Apify's own n8n node cannot be chosen here. Paste the same
 
 ## Operations
 
+The node has one resource, **Document**, with two operations:
+
 | Operation | What it reads |
 | --- | --- |
-| Read Binary File | A file that an earlier node has put into the item. Enter the name of its field, often `data`. |
-| Read File From Address | A public web address. Share links of Google Drive and Dropbox work too. |
+| Read From File | A file that an earlier node has put into the item. Enter the name of its field, often `data`. |
+| Read From URL | A public web address. Share links of Google Drive and Dropbox work too. |
 
 Files can be PDF, PNG, JPEG, TIFF, WebP, BMP or GIF. Each input item is one file and one run on Apify. The files are read one after the other.
 
@@ -87,7 +89,7 @@ If the timeout is reached, or you cancel the workflow, the node stops the run. A
 
 ## Your files
 
-**Read Binary File**
+**Read From File**
 
 1. The node uploads the file to a new, private store in **your own Apify account**.
 2. The Actor gets a signed link to this one file. Your API token is not in the link.
@@ -95,7 +97,7 @@ If the timeout is reached, or you cancel the workflow, the node stops the run. A
 
 If n8n itself is stopped in the middle, the upload can stay in your account. The store has no name, so Apify deletes it when the storage time of your plan ends. Until then, anyone who has the complete link can open the file.
 
-**Read File From Address**: the Actor downloads the file from the address. Nothing is uploaded.
+**Read From URL**: the Actor downloads the file from the address. Nothing is uploaded.
 
 **Reading**
 
